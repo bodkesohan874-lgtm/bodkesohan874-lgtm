@@ -8,7 +8,7 @@ I enjoy building cross-platform mobile apps, Python automation & Telegram bots, 
 
 ### 🚀 Featured Projects
 - **[DropAlert (@DropAlertIN_bot)](https://github.com/bodkesohan874-lgtm/price-tracker-bot)** — Python Telegram bot for e-commerce price-drop & stock monitoring (ScraperAPI, Supabase, Render).
-- **[CodeCravers Academy](https://github.com/bodkesohan874-lgtm/codecravers_academy)** — Flutter & Supabase mobile app for coaching class management (roster, courses, attendance & fees).
+- **[EduTrack LMS](https://github.com/bodkesohan874-lgtm/edutrack-lms)** — Flutter & Supabase mobile app for coaching class management (roster, courses, attendance & fees).
 - **[Portfolio & Web Assignments](https://github.com/bodkesohan874-lgtm/my-portfolio-website)** — Responsive HTML/CSS/JS portfolio with an interactive calculator and assignments. *(Live: [View Website](https://bodkesohan874-lgtm.github.io/my-portfolio-website/))*
 
 ---
