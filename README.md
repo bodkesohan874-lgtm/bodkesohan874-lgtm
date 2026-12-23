@@ -30,4 +30,4 @@ I enjoy building cross-platform mobile apps, Python automation & Telegram bots, 
 ### 📬 Connect with Me
 - **Email:** bodkesohan874@gmail.com
 - **Location:** Pune, Maharashtra, India
-- ** LinkedIn** https://www.linkedin.com/in/sohan-bodke/
+- **LinkedIn:** https://www.linkedin.com/in/sohan-bodke/
