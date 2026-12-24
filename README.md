@@ -7,7 +7,7 @@ I enjoy building cross-platform mobile apps, Python automation & Telegram bots, 
 ---
 
 ### 🚀 Featured Projects
-- - **[Swarajya Granth](https://bodkesohan874-lgtm.github.io/swarajya-itihas/)** — Bilingual (English & Marathi) interactive Maratha history portal with 19 chapters, 15 forts, 16 heroes, 1594–1818 timeline, 25+ MCQs, audio reader, and offline PWA support. ([Code](https://github.com/bodkesohan874-lgtm/swarajya-itihas))
+- **[Swarajya Granth](https://bodkesohan874-lgtm.github.io/swarajya-itihas/)** — Bilingual (English & Marathi) interactive Maratha history portal with 19 chapters, 15 forts, 16 heroes, 1594–1818 timeline, 25+ MCQs, audio reader, and offline PWA support. ([Code](https://github.com/bodkesohan874-lgtm/swarajya-itihas))
 - **[DropAlert (@DropAlertIN_bot)](https://github.com/bodkesohan874-lgtm/price-tracker-bot)** — Python Telegram bot for e-commerce price-drop & stock monitoring (ScraperAPI, Supabase, Render).
 - **[EduTrack LMS](https://github.com/bodkesohan874-lgtm/edutrack-lms)** — Flutter & Supabase mobile app for coaching class management (roster, courses, attendance & fees).
 - **[Portfolio & Web Assignments](https://github.com/bodkesohan874-lgtm/my-portfolio-website)** — Responsive HTML/CSS/JS portfolio with an interactive calculator and assignments. *(Live: [View Website](https://bodkesohan874-lgtm.github.io/my-portfolio-website/))*
